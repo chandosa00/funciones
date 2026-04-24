@@ -1,0 +1,12 @@
+#break - sentencia que detiene un blucle sin importar si ya termino
+
+lista_frutas = ['pera', 'manzana', 'naranja', 'platano']
+contador = 0
+
+for i in lista_frutas:
+    if i == 'naranja':
+        print(f'encontre la {i} ! ')
+        break
+    contador += 1
+    print('interacion', contador)
+    print(i)

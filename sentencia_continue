@@ -1,0 +1,14 @@
+"""continue - sentencia que salta a la siguiente interaccion del bucle 
+   es util si necesitas omitir ciertas interacciones
+"""
+
+asistencia_alumnos = ['gerald beltran', 'diego calfuñanco', 'matias carvajal', 'aldana crisostomo']
+contador = 0
+
+for i in asistencia_alumnos:
+    if i == 'diego calfuñanco':
+        print(f'se encuentra ausente el alumno {i} ! ')
+        continue
+    contador += 1
+    print('interacion', contador)
+    print(i)
